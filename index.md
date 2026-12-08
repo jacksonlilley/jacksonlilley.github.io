@@ -28,3 +28,6 @@ How do wildfires affect snowpack accumulation and snowmelt over time?
 
 ### Rocky Mountain National Park Vegetation Assignment
 <a href="rocky-mountain-vegetation.html">Rocky Mountain National Park Vegetation Assignment</a>
+
+### Earth Data Analytics Final Project
+<a href="final-project.html">Ocean Warming and Whale Shark Distribution in the Coral Sea</a>
