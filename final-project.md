@@ -50,6 +50,14 @@ Although temperatures changed from year to year, the results showed that ocean t
 
 *Figure 1. Average annual sea surface temperature in the Coral Sea study area from 2007 to 2024.*
 
+<iframe src="sea_surface_temperature.html"
+        width="100%"
+        height="650"
+        style="border:none;">
+</iframe>
+
+*Figure 2. Map showing annual sea surface temperatures in the Coral Sea study area from 2007 to 2024. 
+
 ### Whale Shark Observations
 
 The whale shark observation records showed differences in the number and location of observations between 2018 and 2024.
@@ -60,8 +68,8 @@ The increase in observation records did not necessarily mean that the whale shar
 
 <iframe src="whale_shark_observations.html"
         width="100%"
-        height="600"
-        style="border: none;">
+        height="650"
+        style="border:none;">
 </iframe>
 
 *Figure 2. Whale shark observation locations between 2018 and 2024 using OBIS records.*
@@ -76,11 +84,11 @@ Although the observation locations varied between years, there was no clear or c
 
 <iframe src="whale_shark_temperature_map.html"
         width="100%"
-        height="650"
-        style="border: none;">
+        height="700"
+        style="border:none;">
 </iframe>
 
-*Figure 3. Annual sea surface temperature and whale shark observations in the Coral Sea study area.*
+*Figure 3. Annual sea surface temperature and whale shark observations in the Coral Sea.*
 
 
 ## Discussion and Interpretation
@@ -125,5 +133,24 @@ This project looked at how changes in sea surface temperature were related to wh
 Although previous research has shown that temperature can influence whale shark movement, my results did not establish a direct relationship between ocean warming and whale shark migration. Other factors, including food availability and differences in observation effort, could have influenced the patterns.
 
 Overall, this project showed how Python and geographic data can be used to study changes in marine environments. More detailed seasonal data would be useful for better understanding how whale sharks respond to changing ocean conditions.
+
+
+## References
+
+Arrowsmith, L. M., Sequeira, A. M. M., Pattiaratchi, C. B., & Meekan, M. G. (2021). Water temperature is a key driver of horizontal and vertical movements of an ocean giant, the whale shark (*Rhincodon typus*). *Marine Ecology Progress Series, 679*, 101–114. https://doi.org/10.3354/meps13899
+
+Womersley, F. C., et al. (2024). Climate-driven global redistribution of an ocean giant predicts increased threat from shipping. *Nature Climate Change, 14*, 1282–1291. https://doi.org/10.1038/s41558-024-02129-5
+
+D'Antonio, B., et al. (2024). Links between the three-dimensional movements of whale sharks (*Rhincodon typus*) and the bio-physical environment off a coral reef. *Movement Ecology, 12*, Article 10. https://doi.org/10.1186/s40462-024-00452-2
+
+Miller, I. B., et al. (2025). The needle in the haystack: Uncovering the first whale shark (*Rhincodon typus*) aggregation in the Coral Sea. *Ecology and Evolution, 15*(6), e71552. https://doi.org/10.1002/ece3.71552
+
+
+### Data Sources
+
+Ocean Biodiversity Information System (OBIS). Sightings and tracking of Whale Sharks in the Coral Sea (2007–2024). https://obis.org/dataset/538763eb-b436-414b-b353-df94b40187a1
+
+NOAA National Centers for Environmental Information. Optimum Interpolation Sea Surface Temperature (OISST), Version 2.1. https://www.ncei.noaa.gov/products/optimum-interpolation-sst
+
 
 
