@@ -46,7 +46,7 @@ The average annual sea surface temperature in my Coral Sea study area increased 
 
 Although temperatures changed from year to year, the results showed that ocean temperatures were higher at the end of the study period.
 
-!![Average Annual Sea Surface Temperature](img/temperature_line_graph.webp)
+![Average Annual Sea Surface Temperature](img/temperature_line_graph.png)
 
 *Figure 1. Average annual sea surface temperature in the Coral Sea study area from 2007 to 2024.*
 
